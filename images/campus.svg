@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="t d">
+  <title id="t">Головний корпус університету</title>
+  <desc id="d">Плакатна ілюстрація будівлі з колонами, прапором і зірками на фіолетовому тлі</desc>
+  <rect width="640" height="460" fill="#e9e4ff"/>
+  <g fill="#14122b">
+    <path d="M70 70l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/>
+    <path d="M560 60l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+  </g>
+  <circle cx="520" cy="170" r="52" fill="#c8f53c" stroke="#14122b" stroke-width="6"/>
+  <rect x="0" y="372" width="640" height="88" fill="#14122b"/>
+  <rect x="0" y="372" width="640" height="14" fill="#c8f53c" stroke="#14122b" stroke-width="4"/>
+  <rect x="110" y="196" width="420" height="176" fill="#ffffff" stroke="#14122b" stroke-width="6"/>
+  <path d="M90 196 320 96 550 196z" fill="#5b3df5" stroke="#14122b" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="320" cy="150" r="22" fill="#c8f53c" stroke="#14122b" stroke-width="5"/>
+  <path d="M320 150v-12M320 150l9 5" stroke="#14122b" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <g fill="#5b3df5" stroke="#14122b" stroke-width="4">
+    <rect x="138" y="216" width="26" height="156"/>
+    <rect x="196" y="216" width="26" height="156"/>
+    <rect x="418" y="216" width="26" height="156"/>
+    <rect x="476" y="216" width="26" height="156"/>
+  </g>
+  <path d="M276 372v-92a44 44 0 0 1 88 0v92z" fill="#14122b"/>
+  <g fill="#c8f53c" stroke="#14122b" stroke-width="4">
+    <rect x="240" y="228" width="30" height="40"/>
+    <rect x="370" y="228" width="30" height="40"/>
+  </g>
+  <path d="M320 96V40" stroke="#14122b" stroke-width="6"/>
+  <path d="M320 40h46l-10 14 10 14h-46z" fill="#c8f53c" stroke="#14122b" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="236" y="386" width="168" height="16" fill="#5b3df5"/>
+</svg>
